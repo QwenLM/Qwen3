@@ -12,7 +12,7 @@ By default, you can install `sglang` with pip in a clean environment:
 pip install "sglang[all]>=0.4.6.post1"
 ```
 
-If you have encountered issues in installation, please feel free to check the official document for installation ([link](https://docs.sglang.ai/start/install.html)).
+If you have encountered issues in installation, please feel free to check the official document for installation ([link](https://docs.sglang.io/docs/get-started/install)).
 
 ## API Service
 
@@ -204,7 +204,7 @@ For more information, please refer to [our guide on Function Calling](../framewo
 ### Structured/JSON Output
 
 SGLang supports structured/JSON output. 
-Please refer to [SGLang's documentation](https://docs.sglang.ai/backend/structured_outputs.html#OpenAI-Compatible-API).
+Please refer to [SGLang's documentation](https://docs.sglang.io/docs/advanced_features/structured_outputs).
 Besides, it is also recommended to instruct the model to generate the specific format in the system message or in your prompt.
 
 ### Serving Quantized models
