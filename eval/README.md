@@ -21,7 +21,7 @@ Follow the steps below to reproduce the reported scores.
 
 Ensure you have:
 - Python ≥ 3.9
-- Either [vLLM](https://github.com/vllm-project/vllm) or [SGLang](https://github.com/sgl-project/sgl) installed
+- Either [vLLM](https://github.com/vllm-project/vllm) or [SGLang](https://github.com/sgl-project/sglang) installed
 
 Install required dependencies:
 
@@ -51,7 +51,7 @@ python -m vllm.entrypoints.openai.api_server \
 
 ### Optional: Start SGLang Router (Recommended for Faster Evaluation)
 
-Since evaluations can take several days, we recommend using **SGLang** with data parallelism to accelerate inference. See the [SGLang Router documentation](https://docs.sglang.ai/router/router.html) for details.
+Since evaluations can take several days, we recommend using **SGLang** with data parallelism to accelerate inference. See the [SGLang Router documentation](https://docs.sglang.io/docs/advanced_features/dp_dpa_router_guide) for details.
 
 Start the SGLang router server:
 
