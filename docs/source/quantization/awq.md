@@ -14,6 +14,10 @@ AutoAWQ implements the Activation-aware Weight Quantization (AWQ) algorithm for 
 
 In this document, we show you how to use the quantized model with Hugging Face `transformers` and also how to quantize your own model.
 
+:::{important}
+Lower memory use or faster inference does not by itself establish that a quantized model preserves quality for your workload. Before deployment, compare the original and quantized models on a frozen, task-representative evaluation set. Include both automated metrics and task-specific checks (for example, accuracy, refusal behavior, language fidelity, tool use, and long-context behavior), using identical prompts and generation settings. A small quiz or a single aggregate metric can miss regressions; inspect failures and repeat the evaluation after changing the quantization method, bit width, group size, calibration data, or serving engine.
+:::
+
 ## Usage of AWQ Models with Hugging Face transformers
 
 Now, `transformers` has officially supported AutoAWQ, which means that you can directly use the quantized model with `transformers`. 
