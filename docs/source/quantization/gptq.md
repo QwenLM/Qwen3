@@ -7,6 +7,10 @@ To be updated for Qwen3.
 [GPTQ](https://arxiv.org/abs/2210.17323) is a quantization method for GPT-like LLMs, which uses one-shot weight quantization based on approximate second-order information.
 In this document, we show you how to use the quantized model with Hugging Face `transformers` and also how to quantize your own model with [AutoGPTQ](https://github.com/AutoGPTQ/AutoGPTQ).
 
+:::{important}
+Lower memory use or faster inference does not by itself establish that a quantized model preserves quality for your workload. Before deployment, compare the original and quantized models on a frozen, task-representative evaluation set. Include both automated metrics and task-specific checks (for example, accuracy, refusal behavior, language fidelity, tool use, and long-context behavior), using identical prompts and generation settings. A small quiz or a single aggregate metric can miss regressions; inspect failures and repeat the evaluation after changing the quantization method, bit width, group size, calibration data, or serving engine.
+:::
+
 ## Usage of GPTQ Models with Hugging Face transformers
 
 :::{note}

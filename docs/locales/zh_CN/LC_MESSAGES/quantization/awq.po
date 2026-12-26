@@ -40,6 +40,10 @@ msgstr "**AutoAWQ**是一个易于使用的工具包，用于4比特量化模型
 msgid "In this document, we show you how to use the quantized model with Hugging Face `transformers` and also how to quantize your own model."
 msgstr "在本文档中，我们将向您展示如何在Hugging Face `transformers`框架下使用量化模型，以及如何对您自己的模型进行量化"
 
+#: ../../Qwen/source/quantization/awq.md:18
+msgid "Lower memory use or faster inference does not by itself establish that a quantized model preserves quality for your workload. Before deployment, compare the original and quantized models on a frozen, task-representative evaluation set. Include both automated metrics and task-specific checks (for example, accuracy, refusal behavior, language fidelity, tool use, and long-context behavior), using identical prompts and generation settings. A small quiz or a single aggregate metric can miss regressions; inspect failures and repeat the evaluation after changing the quantization method, bit width, group size, calibration data, or serving engine."
+msgstr "更低的显存占用或更快的推理速度，本身并不能证明量化模型在你的工作负载上保持了原有质量。部署前，应在冻结且具有任务代表性的评估集上比较原始模型与量化模型。结合自动化指标和任务特定检查（例如准确率、拒答行为、语言一致性、工具使用和长上下文行为），并使用相同的提示词与生成参数。小型测验或单一汇总指标可能遗漏性能回退；应检查失败案例，并在更改量化方法、位宽、分组大小、校准数据或推理引擎后重新评估。"
+
 #: ../../Qwen/source/quantization/awq.md:17 870ebc162f3749b48fe454df85aaaf4b
 msgid "Usage of AWQ Models with Hugging Face transformers"
 msgstr "在Hugging Face transformers中使用AWQ量化模型"
